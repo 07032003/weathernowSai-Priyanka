@@ -20,6 +20,6 @@ A React web app that shows real-time weather data using the Open-Meteo API.
 - `https://api.open-meteo.com/v1/forecast`
 
 ## 📄 Candidate Info
-- **Name:** Kanchi Sai Priyanka (Praxi)
+- **Name:** Kanchi Sai Priyanka 
 - **Candidate ID:** Naukri1025
 - **Exercise Chosen:** Weather Now

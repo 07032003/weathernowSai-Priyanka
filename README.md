@@ -1,8 +1,25 @@
-# React + Vite
+# 🌤️ Weather Now
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React web app that shows real-time weather data using the Open-Meteo API.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Search any city name
+- Shows temperature, wind speed, and last updated time
+- Dynamic background colors (blue for cold ❄️, orange for hot ☀️)
+- Weather emojis 🌧️❄️☀️⛅ based on real conditions
+- Smooth background transitions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- React JS
+- Open-Meteo API
+- CSS3
+- Hosted on CodeSandbox
+
+## 📡 APIs Used
+- `https://geocoding-api.open-meteo.com/v1/search`
+- `https://api.open-meteo.com/v1/forecast`
+
+## 📄 Candidate Info
+- **Name:** Kanchi Sai Priyanka (Praxi)
+- **Candidate ID:** Naukri1025
+- **Exercise Chosen:** Weather Now
